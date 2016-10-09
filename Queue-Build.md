@@ -12,7 +12,7 @@ You will find the task in the "Utility" category.
 
 ## Configuration
 
-![Configure-QueueBuild](https://github.com/geeklearningio/gl-vsts-tasks-inception/blob/master/Extension/Screenshots/Configure-QueueBuild.png)
+![Configure-QueueBuild](https://github.com/geeklearningio/gl-vsts-tasks-inception/blob/master/Extension/Screenshots/Configure-QueueBuild.PNG)
 
 ### General
 
